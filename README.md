@@ -31,7 +31,7 @@
 
 ### 📌 Current Status
 
-> 🫡 **Grinding exams** *(might be slightly less active)*  
+> 😄 **National Day Holiday** *(will be active more until Monday next week)*  
 > 🤝 **Coding Twin:** [@UserArham](https://github.com/UserArham)  
 > 📍 **Location:** Sharjah, Middle East
 

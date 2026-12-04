@@ -43,3 +43,7 @@
 **Built with curiosity & AI.**
 
 </div>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=true&text=Thanks+for+reading+my+README.md%21&textBg=false&fontSize=45&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=And+enjoy+my+projects%21&descSize=20&descAlign=50&descAlignY=60" alt="Footer Banner" />
+</p>

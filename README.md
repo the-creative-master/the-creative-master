@@ -4,7 +4,12 @@
 
 **Programmer from Sharjah, Middle East** building AI-assisted, zero-bloat web utilities and games.
 
-🌐 **[Visit My Live Project Hub ↗](https://the-creative-master.github.io/the-creative-master)** · 👥 **60+ Followers** · 📦 **16 Repositories**
+<p align="center">
+  <img src="profile/streak.svg" alt="GitHub Streak" />
+</p>
+
+
+🌐 **[Visit My Live Project Hub ↗](https://the-creative-master.github.io/the-creative-master)** · 👥 **70+ Followers** · 📦 **16 Repositories**
 
 </div>
 

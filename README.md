@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm the-creative-master
+# 👋 Hi, I'm the-creative-master [![My Skills](https://skillicons.dev/icons?i=html,css,js,ai,windows)](https://skillicons.dev)
 
 **Programmer from Sharjah, Middle East** building AI-powered, zero-bloat web utilities and games.
 

@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Hi, I'm the-creative-master [![My Skills](https://skillicons.dev/icons?i=html,css,js,ai,windows)](https://skillicons.dev)
+# [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=ABABAB&width=435&lines=Hello.+I+am+the-creative-master)](https://git.io/typing-svg) [![My Skills](https://skillicons.dev/icons?i=html,css,js,ai,windows)](https://skillicons.dev)
 
-**Programmer from Sharjah, Middle East** building AI-powered, zero-bloat web utilities and games.
+**Programmer from Sharjah, Middle East** building AI-assisted, zero-bloat web utilities and games.
 
 🌐 **[Visit My Live Project Hub ↗](https://the-creative-master.github.io/the-creative-master)** · 👥 **60+ Followers** · 📦 **16 Repositories**
 

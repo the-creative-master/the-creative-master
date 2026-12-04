@@ -5,7 +5,7 @@
 **Programmer from Sharjah, Middle East** building AI-assisted, zero-bloat web utilities and games.
 
 <p align="center">
-  <img src="profile/streak.svg" alt="GitHub Streak" />
+  <img src="profile/streak.svg?v=2" alt="GitHub Streak" />
 </p>
 
 

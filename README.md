@@ -36,7 +36,7 @@
 
 ### 📌 Current Status
 
-> 😄 **National Day Holiday** *(will be active more until Monday next week)*  
+> 🏫 **Studying** *(will be active less, especially in Monday -> Thursday)*  
 > 🤝 **Coding Twin:** [@UserArham](https://github.com/UserArham)  
 > 📍 **Location:** Sharjah, Middle East
 

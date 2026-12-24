@@ -4,12 +4,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>the-creative-master — weirdly useful websites</title>
-<meta name="description" content="I'm the-creative-master, a programmer from the Middle East building weirdly useful websites. My best works: BiteSizedUtilities, E++ and Operating System Mayhem." />
+<meta name="description" content="I'm the-creative-master, a programmer from the Middle East building weirdly useful websites. My best works: BiteSizedUtilities, E++ and VeltrionOS." />
 <meta name="theme-color" content="#f3eee3" />
 
 <meta property="og:type" content="website" />
 <meta property="og:title" content="the-creative-master — weirdly useful websites" />
-<meta property="og:description" content="A box of bite-sized utilities, an arcade boss rush where you fight 98 operating systems to the death, and a programming language that is English." />
+<meta property="og:description" content="A box of bite-sized utilities, a mobile OS that lives in your browser, and a programming language that is English." />
 <meta property="og:url" content="https://the-creative-master.github.io/the-creative-master/" />
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23121212'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='27' font-weight='700' fill='%23c8f53c' text-anchor='middle'%3Ecm%3C/text%3E%3C/svg%3E" />
@@ -68,7 +68,7 @@ button,input{font:inherit;color:inherit}
   background:linear-gradient(180deg,rgba(255,255,255,.28),transparent 46%)}
 .app.epp{background:var(--ink);color:var(--lime);font-size:calc(var(--s) * .3);letter-spacing:-.06em}
 .app.bsu{background:var(--gold);color:var(--ink);font-size:calc(var(--s) * .5)}
-.app.osm{background:var(--lav);color:var(--ink);font-family:var(--mono);font-weight:700;font-size:calc(var(--s) * .32);letter-spacing:-.05em}
+.app.vel{background:var(--lav);color:var(--ink);font-size:calc(var(--s) * .5)}
 .badge{position:absolute;top:-7px;right:-7px;z-index:2;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#ff3b30;color:#fff;
   border:2px solid var(--paper);display:grid;place-items:center;font-family:var(--ui);font-size:11px;font-weight:700}
 
@@ -321,9 +321,8 @@ h2 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
 .util-row .u{font-family:var(--mono);font-size:10.5px;font-weight:700;color:#98989d;text-transform:uppercase;letter-spacing:.04em;flex-shrink:0;text-align:right}
 .home-bar{width:96px;height:4px;border-radius:4px;background:rgba(255,255,255,.85);margin:14px auto 0}
 
-/* --- Operating System Mayhem --- */
-.proj.osm{--bg:var(--lav)}
-.proj.osm h3{font-size:clamp(38px,5.2vw,76px);line-height:.9}
+/* --- VeltrionOS (featured #3) --- */
+.proj.vel{--bg:var(--lav)}
 
 /* --- more projects shelf --- */
 .more-head{display:flex;flex-direction:column;gap:12px;margin-top:clamp(44px,6vw,76px);padding-top:clamp(28px,4vw,44px);border-top:var(--bw) solid var(--ink)}
@@ -344,55 +343,36 @@ h2 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
 .m-card:hover small{color:var(--ink-2)}
 .m-go{position:absolute;top:17px;right:18px;font-size:17px;font-weight:800;transition:transform .4s var(--spring)}
 .m-card:hover .m-go{transform:translate(3px,-3px)}
-.osm-wrap{display:flex;flex-direction:column;align-items:center;gap:14px}
-.osm-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:min(100%,420px)}
-.osm-tab{padding:6px 12px;border-radius:999px;border:var(--bw) solid var(--ink);background:var(--paper);color:var(--ink);
-  font-family:var(--mono);font-size:12px;font-weight:700;cursor:pointer;box-shadow:2px 2px 0 var(--ink);
-  transition:transform .25s var(--spring),background .2s,color .2s,box-shadow .25s var(--spring)}
-.osm-tab:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
-.osm-tab.active{background:var(--ink);color:var(--lime)}
-.osm-arena{--accent:#3b82f6;--bg1:#1e3a8a;position:relative;width:min(100%,420px);padding:18px;border-radius:24px;
-  border:var(--bw) solid var(--ink);background:radial-gradient(circle at 50% 42%,var(--bg1),#020617 78%);color:#f8fafc;
-  box-shadow:8px 8px 0 var(--ink);transform:rotate(-1.6deg);transition:transform .6s var(--spring),filter .4s,box-shadow .4s;overflow:hidden;user-select:none}
-.osm-arena:hover{transform:rotate(0deg)}
-.osm-arena.inverted{filter:hue-rotate(155deg) saturate(1.25);box-shadow:8px 8px 0 var(--ink),0 0 40px -6px #f0abfc}
-.osm-arena.exposed{box-shadow:8px 8px 0 var(--lime)}
-.osm-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#94a3b8;margin-bottom:6px}
-.osm-badge{padding:3px 8px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);font-weight:700;background:rgba(2,6,23,.65)}
-.osm-arena.exposed .osm-badge{border-color:var(--lime);color:var(--ink);background:var(--lime)}
-.osm-bname{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-family:var(--display)}
-.osm-bname strong{font-size:22px;font-weight:800;letter-spacing:-.03em;color:#fff}
-.osm-bname span{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
-.osm-btitle{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:#cbd5e1;opacity:.85;margin-bottom:8px}
-.osm-hp{height:12px;border-radius:999px;background:rgba(15,23,42,.9);border:1.5px solid rgba(255,255,255,.22);overflow:hidden;margin-bottom:14px}
-.osm-hp-bar{height:100%;width:100%;background:linear-gradient(90deg,var(--accent),#f43f5e);border-radius:999px;transition:width .22s var(--spring)}
-.osm-stage{position:relative;height:168px;display:grid;place-items:center;border-radius:16px;
-  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
-  background-size:20px 20px;border:1px solid rgba(255,255,255,.1);cursor:crosshair;overflow:hidden}
-.osm-ring{position:absolute;width:136px;height:136px;border-radius:50%;border:2px dashed var(--accent);opacity:.45;animation:spin 12s linear infinite;pointer-events:none}
-.osm-arena.exposed .osm-ring{border-color:var(--lime);opacity:.9;animation-duration:4s}
-.osm-boss{position:relative;z-index:2;width:86px;height:86px;border-radius:24px;display:grid;place-items:center;
-  background:rgba(15,23,42,.85);border:2px solid var(--accent);box-shadow:0 0 28px -4px var(--accent);
-  transition:transform .16s var(--bounce),border-color .2s,box-shadow .2s}
-.osm-boss svg{width:52px;height:52px}
-.osm-boss.hit{transform:scale(.86) rotate(-7deg);border-color:#fff}
-.osm-boss.dead{transform:scale(.5) rotate(24deg);opacity:.35}
-.osm-call{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);z-index:3;padding:4px 10px;border-radius:999px;
-  background:rgba(2,6,23,.88);border:1px solid rgba(255,255,255,.18);font-family:var(--mono);font-size:11px;font-weight:700;
-  color:#e2e8f0;white-space:nowrap;letter-spacing:.03em;pointer-events:none}
-.osm-dmg{position:absolute;z-index:4;font-family:var(--mono);font-weight:700;font-size:14px;color:#fff;
-  text-shadow:0 2px 0 #000;pointer-events:none;animation:dmgpop .65s var(--spring) forwards}
-.osm-dmg.crit{color:var(--lime);font-size:16px}
-@keyframes dmgpop{0%{opacity:1;transform:translate(-50%,0) scale(.8)}100%{opacity:0;transform:translate(-50%,-38px) scale(1.15)}}
-.osm-ctrl{display:grid;grid-template-columns:1.2fr 1.2fr .9fr;gap:8px;margin-top:12px}
-.osm-btn{padding:9px 10px;border-radius:12px;border:1.5px solid rgba(255,255,255,.22);background:rgba(15,23,42,.85);color:#fff;
-  font-family:var(--mono);font-size:12px;font-weight:700;cursor:pointer;transition:transform .2s var(--spring),background .2s,border-color .2s,color .2s}
-.osm-btn:hover{border-color:var(--accent);transform:translateY(-1px)}
-.osm-btn:active{transform:scale(.95)}
-.osm-btn.atk{background:var(--accent);color:#020617;border-color:#fff}
-.osm-btn.evade{border-color:var(--lime);color:var(--lime)}
-.osm-btn.inv.on{background:#f0abfc;color:#020617;border-color:#fff}
-.fine{font-family:var(--ui);font-size:12.5px;opacity:.65;text-align:center}
+/* --- VeltrionOS mini desktop --- */
+.vel-wrap{display:flex;justify-content:center;padding-top:10px}
+.vel-win{width:min(100%,430px);border:var(--bw) solid var(--ink);border-radius:20px;overflow:hidden;
+  background:var(--paper);box-shadow:8px 8px 0 var(--ink);transform:rotate(-1.5deg);
+  transition:transform .6s var(--spring)}
+.vel-win:hover{transform:rotate(0deg) translateY(-4px)}
+.vel-bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:var(--ink);color:var(--paper);
+  font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.02em}
+.vel-bar i{width:11px;height:11px;border-radius:50%;flex-shrink:0}
+.vel-bar i:nth-child(1){background:#ff5f57}
+.vel-bar i:nth-child(2){background:#febc2e}
+.vel-bar i:nth-child(3){background:#28c840}
+.vel-bar span{margin-left:6px;opacity:.75;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vel-menubar{display:flex;justify-content:space-between;gap:10px;padding:7px 14px;background:#2c2c2e;color:#f2f2f7;
+  font-family:var(--ui);font-size:11.5px;font-weight:600}
+.vel-apps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 8px;padding:22px 20px 24px;
+  background:radial-gradient(circle at 25% 0%,#4b4370,#26223c 75%)}
+.vel-app{display:flex;flex-direction:column;align-items:center;gap:7px;font-family:var(--ui);user-select:none}
+.vel-app b{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:23px;
+  background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,.08)),#5b5380;
+  border:1.5px solid rgba(255,255,255,.35);box-shadow:0 4px 10px -4px rgba(0,0,0,.5);
+  transition:transform .3s var(--bounce)}
+.vel-app:hover b{transform:translateY(-3px) scale(1.06)}
+.vel-app small{color:#e7e4f2;font-size:11.5px;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.vel-dock{display:flex;justify-content:center;gap:12px;padding:10px 14px 14px;background:#1b1826;
+  border-top:1px solid rgba(255,255,255,.18)}
+.vel-dock span{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-size:18px;
+  background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.3);
+  transition:transform .3s var(--bounce)}
+.vel-dock span:hover{transform:translateY(-4px)}
 
 /* =========================================================
    ABOUT
@@ -566,9 +546,9 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
           <span class="t"><b>E++</b><small>A programming language that is English</small></span>
           <span class="chev" aria-hidden="true">›</span>
         </a>
-        <a href="#osm">
-          <span class="app osm" aria-hidden="true">&gt;:)</span>
-          <span class="t"><b>Operating System Mayhem</b><small>Fight 98 operating systems to the death</small></span>
+        <a href="#vel">
+          <span class="app vel" aria-hidden="true">📱</span>
+          <span class="t"><b>VeltrionOS</b><small>A whole mobile OS in your browser</small></span>
           <span class="chev" aria-hidden="true">›</span>
         </a>
       </nav>
@@ -580,8 +560,8 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
 <div class="marquee-zone" aria-hidden="true">
   <div class="marquee">
     <div class="track">
-      <span>Useful first</span><span>Interesting always</span><span>BiteSizedUtilities</span><span>E++</span><span>Operating System Mayhem</span><span>Secret codes included</span><span>Made in Sharjah</span>
-      <span>Useful first</span><span>Interesting always</span><span>BiteSizedUtilities</span><span>E++</span><span>Operating System Mayhem</span><span>Secret codes included</span><span>Made in Sharjah</span>
+      <span>Useful first</span><span>Interesting always</span><span>BiteSizedUtilities</span><span>E++</span><span>VeltrionOS</span><span>Secret codes included</span><span>Made in Sharjah</span>
+      <span>Useful first</span><span>Interesting always</span><span>BiteSizedUtilities</span><span>E++</span><span>VeltrionOS</span><span>Secret codes included</span><span>Made in Sharjah</span>
     </div>
   </div>
 </div>
@@ -704,59 +684,45 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
         </div>
       </article>
 
-      <!-- ---------- OPERATING SYSTEM MAYHEM ---------- -->
-      <article class="proj osm reveal" id="osm" aria-labelledby="p-osm">
+      <!-- ---------- VELTRIONOS ---------- -->
+      <article class="proj vel reveal" id="vel" aria-labelledby="p-vel">
         <div>
           <div class="proj-meta">
             <span class="pill"><i></i>Live</span>
-            <span class="proj-num">03 / ARCADE BOSS RUSH</span>
+            <span class="proj-num">03 / MOBILE OS</span>
           </div>
           <div class="proj-name">
-            <span class="app osm" aria-hidden="true">&gt;:)</span>
-            <h3 id="p-osm">Operating System Mayhem</h3>
+            <span class="app vel" aria-hidden="true">📱</span>
+            <h3 id="p-vel">VeltrionOS</h3>
           </div>
-          <p class="headline">Fight Windows 11 to the death.</p>
-          <p class="quote">“Have you ever wanted to fight Windows 11 to the death? Or MacOS Tahoe? Now you can &gt;:)”</p>
-          <p class="desc">A single-file arcade boss rush starring <b>98 operating systems</b> across Windows, macOS and Linux history. Dash through live BSODs and UAC prompts for a <b>Perfect Evade</b> (+50% damage), build custom bosses as <b>.weusearchbtw</b> files, or flip into Invert mode to face a <b>one-quadrillion-HP Arch Linux</b>.</p>
+          <p class="headline">A whole mobile OS, in a browser tab.</p>
+          <p class="quote">“It has everything a normal OS needs — and <u>so much more</u>.”</p>
+          <p class="desc">A mobile OS I built inspired by AnuraOS, which does everything — and better. Web proxies, GitHub repository importers, apps and much more, all running right in your browser. No installs, no waiting.</p>
           <ul class="chips">
-            <li>98 OS bosses</li><li>Windows · macOS · Linux</li><li>Perfect Evade (+50% dmg)</li><li>Invert · 1QD HP Arch</li><li>.weusearchbtw boss maker</li><li>no build step</li>
+            <li>mobile OS</li><li>web proxies</li><li>github importers</li><li>app grid</li><li>runs in-browser</li><li>no installs</li>
           </ul>
           <div class="proj-cta">
-            <a class="btn btn-ink" href="https://the-creative-master.github.io/Operating-System-Mayhem-/" target="_blank" rel="noopener">Play the Boss Rush <span class="arr ne">↗</span></a>
-            <a class="more" href="https://github.com/the-creative-master/Operating-System-Mayhem-" target="_blank" rel="noopener">Source on GitHub</a>
+            <a class="btn btn-ink" href="https://the-creative-master.github.io/VeltrionOS/" target="_blank" rel="noopener">Boot VeltrionOS <span class="arr ne">↗</span></a>
+            <a class="more" href="https://github.com/the-creative-master/VeltrionOS" target="_blank" rel="noopener">Source on GitHub</a>
           </div>
         </div>
 
-        <div class="osm-wrap">
-          <div class="osm-tabs" id="osmTabs" role="tablist" aria-label="Choose an OS boss">
-            <button type="button" class="osm-tab" data-boss="w98">Win 98</button>
-            <button type="button" class="osm-tab active" data-boss="w11">Win 11</button>
-            <button type="button" class="osm-tab" data-boss="tahoe">macOS Tahoe</button>
-            <button type="button" class="osm-tab" data-boss="arch">Arch Linux</button>
+        <div class="vel-wrap" role="group" aria-label="VeltrionOS preview">
+          <div class="vel-win">
+            <div class="vel-bar"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span>VeltrionOS — mobileOS.web</span></div>
+            <div class="vel-menubar"><span>📱 VeltrionOS</span><span>Proxy · Files · GitHub · 9:41</span></div>
+            <div class="vel-apps">
+              <div class="vel-app"><b>📁</b><small>Files</small></div>
+              <div class="vel-app"><b>🌐</b><small>Proxy</small></div>
+              <div class="vel-app"><b>⬇️</b><small>Importer</small></div>
+              <div class="vel-app"><b>📝</b><small>Notes</small></div>
+              <div class="vel-app"><b>🧮</b><small>Calc</small></div>
+              <div class="vel-app"><b>🛡️</b><small>Security</small></div>
+              <div class="vel-app"><b>🎵</b><small>Music</small></div>
+              <div class="vel-app"><b>⚙️</b><small>Settings</small></div>
+            </div>
+            <div class="vel-dock"><span>🏠</span><span>🌐</span><span>💬</span><span>⚙️</span></div>
           </div>
-          <div class="osm-arena" id="osmArena" role="group" aria-label="Operating System Mayhem mini boss fight">
-            <div class="osm-top">
-              <span id="osmRank">BOSS 46 / 98 · WINDOWS</span>
-              <span class="osm-badge" id="osmBadge">CTRL + ALT + DELETE</span>
-            </div>
-            <div class="osm-bname">
-              <strong id="osmName">Windows 11</strong>
-              <span id="osmHpTxt">1.25B / 1.25B HP</span>
-            </div>
-            <div class="osm-btitle" id="osmTitle">“ROUNDED CORNERS, SHARP DAMAGE”</div>
-            <div class="osm-hp" aria-hidden="true"><div class="osm-hp-bar" id="osmHpBar"></div></div>
-            <div class="osm-stage" id="osmStage" title="Click to attack boss">
-              <div class="osm-ring" aria-hidden="true"></div>
-              <div class="osm-boss" id="osmBoss" aria-hidden="true"></div>
-              <div class="osm-call" id="osmCall">⚡ CASTS BSOD 2.0</div>
-            </div>
-            <div class="osm-ctrl">
-              <button type="button" class="osm-btn atk" id="osmAtk">⚡ Attack</button>
-              <button type="button" class="osm-btn evade" id="osmEvade">💨 Perfect Evade</button>
-              <button type="button" class="osm-btn inv" id="osmInv">☄ Invert</button>
-            </div>
-          </div>
-          <p class="fine">Click the boss or mash ⚡ Attack. Dash for a Perfect Evade (+50% dmg) or flip Invert for 1QD-HP Arch.</p>
         </div>
       </article>
 
@@ -765,74 +731,164 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
     <div class="more-head reveal">
       <div class="tag">[ 01.5 — the rest of the shelf ]</div>
       <h3 class="more-title">More stuff <em>worth a click.</em></h3>
-      <p class="more-side">The three above get the spotlight, but everything else is live too — a browser inside a browser, a mobile OS, limitless chat, kid-friendly space trips and more.</p>
+      <p class="more-side">The three above get the spotlight. This is <b>every other repo I've got</b> — live demos where they exist, GitHub where they don't. Poke around.</p>
     </div>
 
     <div class="more-grid">
-      <a class="m-card reveal" style="--d:0ms" href="https://the-creative-master.github.io/Creativium/" target="_blank" rel="noopener">
-        <span class="m-ico" aria-hidden="true">🌐</span>
-        <b>Creativium</b>
-        <small>A web browser running inside a web browser — proxies and much more.</small>
+      <a class="m-card reveal" style="--d:0ms" href="https://the-creative-master.github.io/Operating-System-Mayhem-/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">💥</span>
+        <b>Operating System Mayhem</b>
+        <small>Fight Windows 11 to the death: 98 OS bosses in a single-file boss rush.</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
-      <a class="m-card reveal" style="--d:30ms" href="https://the-creative-master.github.io/VeltrionOS/" target="_blank" rel="noopener">
-        <span class="m-ico" aria-hidden="true">📱</span>
-        <b>VeltrionOS</b>
-        <small>A mobile OS in your browser: web proxies, GitHub importers and more.</small>
-        <span class="m-go" aria-hidden="true">↗</span>
-      </a>
-      <a class="m-card reveal" style="--d:60ms" href="https://voxelchat.vercel.app" target="_blank" rel="noopener">
-        <span class="m-ico" aria-hidden="true">💬</span>
-        <b>VoxelChat</b>
-        <small>Chat without limits — the only limit is how much of a potato your device is.</small>
-        <span class="m-go" aria-hidden="true">↗</span>
-      </a>
-      <a class="m-card reveal" style="--d:90ms" href="https://the-creative-master.github.io/An-IDE-For-Every-Language/" target="_blank" rel="noopener">
+      <a class="m-card reveal" style="--d:30ms" href="https://the-creative-master.github.io/An-IDE-For-Every-Language/" target="_blank" rel="noopener">
         <span class="m-ico" aria-hidden="true">🧑‍💻</span>
         <b>An IDE For Every Language</b>
         <small>A community mission: an offline .html IDE for every coding language.</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
-      <a class="m-card reveal" style="--d:120ms" href="https://the-creative-master.github.io/FoldrForge/" target="_blank" rel="noopener">
+      <a class="m-card reveal" style="--d:60ms" href="https://the-creative-master.github.io/Creativium/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🌐</span>
+        <b>Creativium</b>
+        <small>A web browser running inside a web browser — proxies and much more.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:90ms" href="https://the-creative-master.github.io/Creativum/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🪞</span>
+        <b>Creativum</b>
+        <small>The Creativium mirror.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:120ms" href="https://voxelchat.vercel.app" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">💬</span>
+        <b>VoxelChat</b>
+        <small>Chat without limits — the only limit is how much of a potato your device is.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:150ms" href="https://the-creative-master.github.io/FoldrForge/" target="_blank" rel="noopener">
         <span class="m-ico" aria-hidden="true">📁</span>
         <b>FoldrForge</b>
         <small>The go-to tool for making (and downloading) folder structures.</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
-      <a class="m-card reveal" style="--d:150ms" href="https://the-creative-master.github.io/RepoScrape/" target="_blank" rel="noopener">
+      <a class="m-card reveal" style="--d:180ms" href="https://the-creative-master.github.io/RepoScrape/" target="_blank" rel="noopener">
         <span class="m-ico" aria-hidden="true">🕷️</span>
         <b>RepoScrape</b>
-        <small>Scrape GitHub repos by topic — the possibilities are endless.</small>
+        <small>Scrape GitHub repos by topic — THE POSSIBILITIES ARE ENDLESS!</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
-      <a class="m-card reveal" style="--d:180ms" href="https://the-creative-master.github.io/space-4-kids/" target="_blank" rel="noopener">
+      <a class="m-card reveal" style="--d:210ms" href="https://the-creative-master.github.io/space-4-kids/" target="_blank" rel="noopener">
         <span class="m-ico" aria-hidden="true">🚀</span>
         <b>space-4-kids</b>
         <small>A fun, wholesome way to explore space with your kids — 3D models included.</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
-      <a class="m-card reveal" style="--d:210ms" href="https://the-creative-master.github.io/20w14infinite-Hub/" target="_blank" rel="noopener">
+      <a class="m-card reveal" style="--d:0ms" href="https://the-creative-master.github.io/20w14infinite-Hub/" target="_blank" rel="noopener">
         <span class="m-ico" aria-hidden="true">🎮</span>
         <b>20w14infinite Hub</b>
         <small>Show off your Minecraft 20w14∞ dimension abominations.</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
-      <a class="m-card reveal" style="--d:240ms" href="https://the-creative-master.github.io/UAE-National-Day/" target="_blank" rel="noopener">
+      <a class="m-card reveal" style="--d:30ms" href="https://the-creative-master.github.io/UAE-National-Day/" target="_blank" rel="noopener">
         <span class="m-ico" aria-hidden="true">🇦🇪</span>
         <b>UAE National Day</b>
-        <small>Celebrating the UAE's 55th birthday. 🎉</small>
+        <small>Celebrating the UAE's 55th birthday. :3</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
-      <a class="m-card reveal" style="--d:270ms" href="https://the-creative-master.github.io/TCM-s-Minecraft-Stuff/" target="_blank" rel="noopener">
+      <a class="m-card reveal" style="--d:60ms" href="https://the-creative-master.github.io/TCM-s-Minecraft-Stuff/" target="_blank" rel="noopener">
         <span class="m-ico" aria-hidden="true">⛏️</span>
         <b>TCM's Minecraft Stuff</b>
         <small>A home for all the mods I publish on CurseForge.</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
-      <a class="m-card reveal" style="--d:300ms" href="https://the-creative-master.github.io/SchoolGames/" target="_blank" rel="noopener">
+      <a class="m-card reveal" style="--d:90ms" href="https://the-creative-master.github.io/SchoolGames/" target="_blank" rel="noopener">
         <span class="m-ico" aria-hidden="true">🎉</span>
         <b>SchoolGames</b>
         <small>Games for school. YAY.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:120ms" href="https://the-creative-master.github.io/AI-Slop/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🤖</span>
+        <b>AI-Slop</b>
+        <small>An experiment in the open.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:150ms" href="https://the-creative-master.github.io/Calculator/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🧮</span>
+        <b>Calculator</b>
+        <small>Very normal calculator....</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:180ms" href="https://the-creative-master.github.io/TCMs-Jump/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🦘</span>
+        <b>TCMs-Jump</b>
+        <small>I'm gonna use TCM for everything one day.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:210ms" href="https://the-creative-master.github.io/GX-Launcher-test/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🎛️</span>
+        <b>GX-Launcher-test</b>
+        <small>Test playground for GX launcher updates.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:0ms" href="https://the-creative-master.github.io/test/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🧫</span>
+        <b>test</b>
+        <small>A test repo. It is somehow live.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:30ms" href="https://github.com/the-creative-master/TCM-License" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">📜</span>
+        <b>TCM-License</b>
+        <small>The perfect middle ground of licenses.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:60ms" href="https://github.com/the-creative-master/what-the-f-ck-" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🤯</span>
+        <b>what-the-f-ck-</b>
+        <small>A mystery repo. Even I'm not sure.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:90ms" href="https://github.com/the-creative-master/ASCII-Flappy-Bird" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🐦</span>
+        <b>ASCII-Flappy-Bird</b>
+        <small>.....idk idk idk idk idk idk</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:120ms" href="https://github.com/the-creative-master/RustForest" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🌲</span>
+        <b>RustForest</b>
+        <small>Yeah idk, just wanna learn Rust so badly.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:150ms" href="https://github.com/the-creative-master/Github-Achievements-Overhaul-Concept" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🏆</span>
+        <b>Github-Achievements-Overhaul-Concept</b>
+        <small>A concept overhaul of GitHub achievements.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:180ms" href="https://github.com/the-creative-master/Google-safe-browsing-" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🛡️</span>
+        <b>Google-safe-browsing-</b>
+        <small>Experiments around Google Safe Browsing.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:210ms" href="https://github.com/the-creative-master/profilepicture-for-userarham" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🖼️</span>
+        <b>profilepicture-for-userarham</b>
+        <small>An AI-generated pfp for @UserArhamIsGone. lol</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:0ms" href="https://github.com/the-creative-master/some-16-bit-games-wasm" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🕹️</span>
+        <b>some-16-bit-games-wasm</b>
+        <small>✌🏽 I wanna collab on this.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:30ms" href="https://github.com/the-creative-master/justatest" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🧪</span>
+        <b>justatest</b>
+        <small>I'm just testing smoething.</small>
         <span class="m-go" aria-hidden="true">↗</span>
       </a>
     </div>
@@ -878,7 +934,7 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
     <div class="small-links reveal">
       <a class="btn" href="https://the-creative-master.github.io/BiteSizedUtilities/" target="_blank" rel="noopener"><span class="app bsu" aria-hidden="true">🧰</span>BiteSizedUtilities <span class="arr ne">↗</span></a>
       <a class="btn" href="https://the-creative-master.github.io/E-Plus-Plus/" target="_blank" rel="noopener"><span class="app epp" aria-hidden="true">E++</span>E++ <span class="arr ne">↗</span></a>
-      <a class="btn" href="https://the-creative-master.github.io/Operating-System-Mayhem-/" target="_blank" rel="noopener"><span class="app osm" aria-hidden="true">&gt;:)</span>Operating System Mayhem <span class="arr ne">↗</span></a>
+      <a class="btn" href="https://the-creative-master.github.io/VeltrionOS/" target="_blank" rel="noopener"><span class="app vel" aria-hidden="true">📱</span>VeltrionOS <span class="arr ne">↗</span></a>
     </div>
   </div>
 </section>
@@ -1085,138 +1141,6 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
     })();
   });
 
-  /* ---------- Operating System Mayhem mini boss fight ---------- */
-  var BOSSES = {
-    w98: {
-      name: 'Windows 98', rank: 'BOSS 12 / 98 · WINDOWS', ring: 'CTRL + ALT + DELETE',
-      title: '“THE GRAYSCREEN OF DEATH”', hp: 1861594, invHp: 1100000000,
-      accent: '#eab308', bg1: '#232946',
-      atks: ['BSOD', 'HOURGLASS', 'POPUPS', 'EXPLORER.EXE'],
-      dead: 'It only took 26 years.',
-      svg: '<svg viewBox="0 0 64 64"><circle cx="21" cy="21" r="11" fill="#ff5a3c"/><circle cx="43" cy="19" r="11" fill="#7ac74f"/><circle cx="21" cy="43" r="11" fill="#35c3f3"/><circle cx="43" cy="41" r="11" fill="#ffd54f"/></svg>'
-    },
-    w11: {
-      name: 'Windows 11', rank: 'BOSS 46 / 98 · WINDOWS', ring: 'CTRL + ALT + DELETE',
-      title: '“ROUNDED CORNERS, SHARP DAMAGE”', hp: 1247670760, invHp: 840000000000,
-      accent: '#3b82f6', bg1: '#1e3a8a',
-      atks: ['BSOD 2.0', 'WIN KEY', 'HOT CORNER', 'GAME BAR'],
-      dead: 'My corners are rounded. My grudges are not.',
-      svg: '<svg viewBox="0 0 64 64"><rect x="10" y="10" width="20" height="20" rx="5" fill="#60a5fa"/><rect x="34" y="10" width="20" height="20" rx="5" fill="#3b82f6"/><rect x="10" y="34" width="20" height="20" rx="5" fill="#93c5fd"/><rect x="34" y="34" width="20" height="20" rx="5" fill="#1d4ed8"/></svg>'
-    },
-    tahoe: {
-      name: 'macOS 26 Tahoe', rank: 'BOSS 48 / 98 · MACOS', ring: 'MAGSAFE SHOCKWAVE',
-      title: '“LIQUID GLASS, LIQUID DREAD”', hp: 1904358886, invHp: 4200000000000,
-      accent: '#22d3ee', bg1: '#083344',
-      atks: ['LIQUID GLASS', 'FORCE QUIT', 'SPOTLIGHT', 'PHOTO BOOTH'],
-      dead: 'Turns out it shatters at 6,500 damage a hit.',
-      svg: '<svg viewBox="0 0 64 64"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ecfeff"/><stop offset="50%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0891b2"/></linearGradient></defs><path d="M32 14 C42 8,54 20,48 36 C44 48,37 54,32 52 C27 54,20 48,16 36 C10 20,22 8,32 14 Z" fill="url(#tg)"/><ellipse cx="27" cy="9" rx="3.5" ry="5.5" transform="rotate(35 27 9)" fill="#bef264"/></svg>'
-    },
-    arch: {
-      name: 'Arch Linux', rank: 'BOSS 98 / 98 · LINUX FINALE', ring: 'AUR SHOCKWAVE',
-      title: '“I USE ARCH, BTW”', hp: 5798673458, invHp: 1000000000000000,
-      accent: '#38bdf8', bg1: '#062a44',
-      atks: ['PACMAN -SYU', 'PKGBUILD', 'RTFM', 'KERNEL PANIC'],
-      dead: 'Arch has been uninstalled.',
-      svg: '<svg viewBox="0 0 64 64"><path d="M32 8 L52 54 L39 49 L32 33 L25 49 L12 54 Z" fill="#38bdf8"/><circle cx="32" cy="26" r="3" fill="#020617"/></svg>'
-    }
-  };
-  var osmArena = $('osmArena'), osmTabs = $('osmTabs'), osmRank = $('osmRank'), osmBadge = $('osmBadge'),
-      osmName = $('osmName'), osmHpTxt = $('osmHpTxt'), osmTitle = $('osmTitle'), osmHpBar = $('osmHpBar'),
-      osmStage = $('osmStage'), osmBoss = $('osmBoss'), osmCall = $('osmCall'),
-      osmAtk = $('osmAtk'), osmEvade = $('osmEvade'), osmInv = $('osmInv');
-  var curKey = 'w11', curHp = 0, maxHp = 0, inverted = false, exposedUntil = 0, expTimer = null, atkIdx = 0;
-
-  function fmtHp(n){
-    n = Math.max(0, n);
-    if (n >= 1e15) return (n / 1e15).toFixed(2) + 'QD';
-    if (n >= 1e12) return (n / 1e12).toFixed(2) + 'T';
-    if (n >= 1e9) return (n / 1e9).toFixed(2) + 'B';
-    if (n >= 1e6) return (n / 1e6).toFixed(2) + 'M';
-    if (n >= 1e3) return Math.round(n / 1e3) + 'K';
-    return String(Math.round(n));
-  }
-  function loadBoss(key){
-    curKey = key;
-    var b = BOSSES[key];
-    maxHp = inverted ? b.invHp : b.hp;
-    curHp = maxHp;
-    atkIdx = 0;
-    osmArena.style.setProperty('--accent', b.accent);
-    osmArena.style.setProperty('--bg1', b.bg1);
-    osmRank.textContent = inverted ? 'MIRROR · 200-LVL VETERAN' : b.rank;
-    osmName.textContent = b.name;
-    osmTitle.textContent = b.title;
-    osmBoss.innerHTML = b.svg;
-    osmBoss.classList.remove('dead');
-    osmCall.textContent = '⚡ CASTS ' + b.atks[0];
-    osmTabs.querySelectorAll('.osm-tab').forEach(function(t){
-      t.classList.toggle('active', t.dataset.boss === key);
-    });
-    updateOsmHud();
-  }
-  function updateOsmHud(){
-    var b = BOSSES[curKey];
-    var isExp = Date.now() < exposedUntil;
-    osmArena.classList.toggle('exposed', isExp);
-    osmBadge.textContent = isExp ? 'EXPOSED · 1.5× DMG' : b.ring;
-    osmHpTxt.textContent = fmtHp(curHp) + ' / ' + fmtHp(maxHp) + ' HP';
-    osmHpBar.style.width = Math.max(0, Math.min(100, (curHp / maxHp) * 100)) + '%';
-  }
-  function spawnDmg(txt, crit){
-    var s = document.createElement('span');
-    s.className = 'osm-dmg' + (crit ? ' crit' : '');
-    s.textContent = txt;
-    s.style.left = (42 + Math.random() * 16) + '%';
-    s.style.top = (28 + Math.random() * 18) + '%';
-    osmStage.appendChild(s);
-    setTimeout(function(){ if (s.parentNode) s.parentNode.removeChild(s); }, 650);
-  }
-  function hitBoss(){
-    var b = BOSSES[curKey];
-    if (curHp <= 0) { loadBoss(curKey); return; }
-    var isExp = Date.now() < exposedUntil;
-    var pct = (0.14 + Math.random() * 0.05) * (isExp ? 1.5 : 1);
-    var dmg = Math.max(1, Math.round(maxHp * pct));
-    curHp = Math.max(0, curHp - dmg);
-    osmBoss.classList.remove('hit');
-    void osmBoss.offsetWidth;
-    osmBoss.classList.add('hit');
-    spawnDmg('-' + fmtHp(dmg) + (isExp ? ' CRIT!' : ''), isExp);
-    atkIdx = (atkIdx + 1) % b.atks.length;
-    if (curHp <= 0) {
-      osmBoss.classList.add('dead');
-      osmCall.textContent = '💀 “' + b.dead + '”';
-      osmAtk.textContent = '↻ Rematch';
-      notify('🏆', b.name + ' defeated!', b.dead);
-    } else {
-      osmCall.textContent = '⚡ CASTS ' + b.atks[atkIdx];
-      osmAtk.textContent = '⚡ Attack';
-    }
-    updateOsmHud();
-  }
-  osmTabs.addEventListener('click', function(e){
-    var t = e.target.closest('.osm-tab'); if (!t) return;
-    osmAtk.textContent = '⚡ Attack';
-    loadBoss(t.dataset.boss);
-  });
-  osmStage.addEventListener('click', hitBoss);
-  osmAtk.addEventListener('click', hitBoss);
-  osmEvade.addEventListener('click', function(){
-    exposedUntil = Date.now() + 2200;
-    clearTimeout(expTimer);
-    updateOsmHud();
-    osmCall.textContent = '💨 PERFECT EVADE! BOSS EXPOSED (2.2s)';
-    expTimer = setTimeout(updateOsmHud, 2250);
-  });
-  osmInv.addEventListener('click', function(){
-    inverted = !inverted;
-    osmInv.classList.toggle('on', inverted);
-    osmArena.classList.toggle('inverted', inverted);
-    osmAtk.textContent = '⚡ Attack';
-    loadBoss(curKey);
-    if (inverted) notify('☄️', 'Mirror Dimension active', 'Win 98: 1.1B HP · Arch Linux: 1QD HP');
-  });
-  loadBoss('w11');
 })();
 </script>
 </body>

@@ -4,12 +4,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>the-creative-master — weirdly useful websites</title>
-<meta name="description" content="I'm the-creative-master, a programmer from the Middle East building weirdly useful websites. My best works: E++, BiteSizedUtilities and Operating System Mayhem." />
+<meta name="description" content="I'm the-creative-master, a programmer from the Middle East building weirdly useful websites. My best works: BiteSizedUtilities, E++ and Operating System Mayhem." />
 <meta name="theme-color" content="#f3eee3" />
 
 <meta property="og:type" content="website" />
 <meta property="og:title" content="the-creative-master — weirdly useful websites" />
-<meta property="og:description" content="A programming language that is English, a box of bite-sized utilities, and an arcade boss rush where you fight 98 operating systems to the death." />
+<meta property="og:description" content="A box of bite-sized utilities, an arcade boss rush where you fight 98 operating systems to the death, and a programming language that is English." />
 <meta property="og:url" content="https://the-creative-master.github.io/the-creative-master/" />
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23121212'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='27' font-weight='700' fill='%23c8f53c' text-anchor='middle'%3Ecm%3C/text%3E%3C/svg%3E" />
@@ -252,12 +252,13 @@ h2 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
 .chips li{font-family:var(--mono);font-size:12.5px;font-weight:500;padding:6px 11px;border-radius:999px;border:1.5px solid currentColor}
 .proj-cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 
-/* --- E++ (featured) --- */
-.proj.epp{--bg:var(--ink);--fg:var(--paper);padding-top:clamp(28px,4.4vw,64px)}
-.proj.epp .btn{border-color:var(--paper);--sh:var(--lime)}
-.proj.epp .app.epp{border-color:var(--paper);box-shadow:3px 3px 0 var(--lime)}
-.proj.epp h3 .pp{color:var(--lime)}
-.proj.epp .more{color:var(--lime)}
+/* --- featured card (BiteSizedUtilities — the favourite) --- */
+.proj.featured{--bg:var(--ink);--fg:var(--paper);padding-top:clamp(28px,4.4vw,64px)}
+.proj.featured .btn{border-color:var(--paper);--sh:var(--lime)}
+.proj.featured .app{border-color:var(--paper);box-shadow:3px 3px 0 var(--lime)}
+.proj.featured h3 .pp{color:var(--lime)}
+.proj.featured .more{color:var(--lime)}
+.proj.featured .phone{border-color:var(--paper);box-shadow:8px 8px 0 var(--lime),inset 0 0 0 2px #3a3a3c}
 .star-burst{position:absolute;top:clamp(-30px,-2vw,-14px);right:clamp(-30px,-2vw,-14px);width:clamp(120px,13vw,170px);aspect-ratio:1;z-index:3;
   display:grid;place-items:center;pointer-events:none}
 .star-burst svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
@@ -323,6 +324,26 @@ h2 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
 /* --- Operating System Mayhem --- */
 .proj.osm{--bg:var(--lav)}
 .proj.osm h3{font-size:clamp(38px,5.2vw,76px);line-height:.9}
+
+/* --- more projects shelf --- */
+.more-head{display:flex;flex-direction:column;gap:12px;margin-top:clamp(44px,6vw,76px);padding-top:clamp(28px,4vw,44px);border-top:var(--bw) solid var(--ink)}
+.more-head .tag{color:var(--muted)}
+.more-title{font-weight:800;font-size:clamp(36px,5.4vw,68px);line-height:.95;letter-spacing:-.045em}
+.more-title em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
+.more-side{font-family:var(--ui);font-size:16.5px;color:var(--muted);max-width:52ch;line-height:1.45;letter-spacing:-.01em}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:16px;margin-top:clamp(22px,3vw,34px)}
+.m-card{position:relative;display:flex;flex-direction:column;gap:7px;padding:20px 46px 18px 20px;border:var(--bw) solid var(--ink);border-radius:22px;
+  background:var(--paper-2);box-shadow:5px 5px 0 var(--ink);text-decoration:none;color:var(--ink);
+  transition:transform .35s var(--spring),box-shadow .35s var(--spring),background .2s}
+.m-card:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink);background:var(--lime)}
+.m-card:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.m-ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:var(--paper);border:var(--bw) solid var(--ink);
+  font-size:21px;box-shadow:2px 2px 0 var(--ink);margin-bottom:6px}
+.m-card b{font-family:var(--display);font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.m-card small{font-family:var(--ui);font-size:14px;line-height:1.42;color:var(--muted)}
+.m-card:hover small{color:var(--ink-2)}
+.m-go{position:absolute;top:17px;right:18px;font-size:17px;font-weight:800;transition:transform .4s var(--spring)}
+.m-card:hover .m-go{transform:translate(3px,-3px)}
 .osm-wrap{display:flex;flex-direction:column;align-items:center;gap:14px}
 .osm-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:min(100%,420px)}
 .osm-tab{padding:6px 12px;border-radius:999px;border:var(--bw) solid var(--ink);background:var(--paper);color:var(--ink);
@@ -535,14 +556,14 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
 
       <nav class="widget" aria-label="My best works">
         <div class="widget-head"><b>My best works</b><span>● All live</span></div>
-        <a href="#epp">
-          <span class="app epp" aria-hidden="true">E++<span class="badge">★</span></span>
-          <span class="t"><b>E++</b><small>A programming language that is English</small></span>
+        <a href="#bsu">
+          <span class="app bsu" aria-hidden="true">🧰<span class="badge">★</span></span>
+          <span class="t"><b>BiteSizedUtilities</b><small>dozens of tools · zero paywalls</small></span>
           <span class="chev" aria-hidden="true">›</span>
         </a>
-        <a href="#bsu">
-          <span class="app bsu" aria-hidden="true">🧰</span>
-          <span class="t"><b>BiteSizedUtilities</b><small>bite-sized useful tools</small></span>
+        <a href="#epp">
+          <span class="app epp" aria-hidden="true">E++</span>
+          <span class="t"><b>E++</b><small>A programming language that is English</small></span>
           <span class="chev" aria-hidden="true">›</span>
         </a>
         <a href="#osm">
@@ -559,8 +580,8 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
 <div class="marquee-zone" aria-hidden="true">
   <div class="marquee">
     <div class="track">
-      <span>Useful first</span><span>Interesting always</span><span>E++</span><span>BiteSizedUtilities</span><span>Operating System Mayhem</span><span>Secret codes included</span><span>Made in Sharjah</span>
-      <span>Useful first</span><span>Interesting always</span><span>E++</span><span>BiteSizedUtilities</span><span>Operating System Mayhem</span><span>Secret codes included</span><span>Made in Sharjah</span>
+      <span>Useful first</span><span>Interesting always</span><span>BiteSizedUtilities</span><span>E++</span><span>Operating System Mayhem</span><span>Secret codes included</span><span>Made in Sharjah</span>
+      <span>Useful first</span><span>Interesting always</span><span>BiteSizedUtilities</span><span>E++</span><span>Operating System Mayhem</span><span>Secret codes included</span><span>Made in Sharjah</span>
     </div>
   </div>
 </div>
@@ -578,8 +599,8 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
 
     <div class="projects">
 
-      <!-- ---------- E++ (featured) ---------- -->
-      <article class="proj epp reveal" id="epp" aria-labelledby="p-epp">
+      <!-- ---------- BITESIZEDUTILITIES (featured — the favourite) ---------- -->
+      <article class="proj featured reveal" id="bsu" aria-labelledby="p-bsu">
         <div class="star-burst" aria-hidden="true">
           <svg viewBox="0 0 100 100"><path fill="#ffd23f" stroke="#121212" stroke-width="2" stroke-linejoin="round" d="M50 2 L58 20 L76 9 L74 30 L95 30 L82 46 L98 60 L78 66 L84 86 L64 80 L58 98 L46 83 L30 97 L28 76 L8 76 L18 58 L2 44 L22 36 L16 16 L36 22 Z"/></svg>
           <span>THE<br>FAVOURITE<br>★</span>
@@ -588,7 +609,62 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
           <div class="proj-meta">
             <span class="pill star">★ Featured</span>
             <span class="pill" style="color:var(--lime)"><i></i>Live</span>
-            <span class="proj-num">01 / LANGUAGE + IDE</span>
+            <span class="proj-num">01 / UTILITIES</span>
+          </div>
+          <div class="proj-name">
+            <span class="app bsu" aria-hidden="true">🧰</span>
+            <h3 id="p-bsu">BiteSized<wbr>Utilities</h3>
+          </div>
+          <p class="headline">Small tools, served in bites.</p>
+          <p class="quote">“Have a bite, have a utility.”</p>
+          <p class="desc">A growing collection of tiny, useful web tools — open one, use it, get on with your day. No installs, no sign-ups, no nonsense. Fast on any device, because utilities should be.</p>
+          <ul class="chips">
+            <li>unit converter</li><li>live demo below ↓</li><li>no installs</li><li>no sign-ups</li><li>phone-friendly</li><li>new tools regularly</li>
+          </ul>
+          <div class="proj-cta">
+            <a class="btn btn-lime" href="https://the-creative-master.github.io/BiteSizedUtilities/" target="_blank" rel="noopener">Open BiteSizedUtilities <span class="arr ne">↗</span></a>
+            <a class="more" href="https://github.com/the-creative-master/BiteSizedUtilities" target="_blank" rel="noopener">Source on GitHub</a>
+          </div>
+        </div>
+
+        <div class="demo-wrap">
+          <span class="demo-note" aria-hidden="true">try this one
+            <svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 4c14 2 26 10 32 26"/><path d="M27 26l8 5 3-9"/></svg>
+          </span>
+          <div class="phone">
+            <div class="screen" role="group" aria-label="Mini unit converter demo">
+              <div class="sbar" aria-hidden="true">
+                <span id="phoneTime">9:41</span>
+                <span class="icons">
+                  <span class="sig"><i style="height:4px"></i><i style="height:6px"></i><i style="height:8px"></i><i style="height:10px"></i></span>
+                  <span class="batt"><b></b></span>
+                </span>
+              </div>
+              <span class="pill-island" aria-hidden="true"></span>
+              <div class="util">
+                <div class="util-tabs" id="utilTabs" role="tablist" aria-label="Choose a category">
+                  <button type="button" class="util-tab active" data-cat="length">📏 Length</button>
+                  <button type="button" class="util-tab" data-cat="weight">⚖️ Weight</button>
+                  <button type="button" class="util-tab" data-cat="temp">🌡️ Temp</button>
+                </div>
+                <div class="util-inrow">
+                  <input class="util-in" id="utilIn" type="text" inputmode="decimal" value="1" aria-label="Value to convert" autocomplete="off" spellcheck="false">
+                  <select class="util-from" id="utilFrom" aria-label="Convert from unit"></select>
+                </div>
+                <div class="util-out" id="utilOut" aria-live="polite"></div>
+              </div>
+              <div class="home-bar" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---------- E++ ---------- -->
+      <article class="proj reveal" id="epp" aria-labelledby="p-epp">
+        <div>
+          <div class="proj-meta">
+            <span class="pill"><i></i>Live</span>
+            <span class="proj-num">02 / LANGUAGE + IDE</span>
           </div>
           <div class="proj-name">
             <span class="app epp" aria-hidden="true">E++</span>
@@ -624,61 +700,6 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
           <div class="out" id="out" aria-live="polite">
             <div class="out-label">output</div>
             <div class="out-idle">press ▶ Run <span class="caret" aria-hidden="true"></span></div>
-          </div>
-        </div>
-      </article>
-
-      <!-- ---------- BITESIZEDUTILITIES ---------- -->
-      <article class="proj reveal" id="bsu" aria-labelledby="p-bsu">
-        <div>
-          <div class="proj-meta">
-            <span class="pill"><i></i>Live</span>
-            <span class="proj-num">02 / UTILITIES</span>
-          </div>
-          <div class="proj-name">
-            <span class="app bsu" aria-hidden="true">🧰</span>
-            <h3 id="p-bsu">BiteSizedUtilities</h3>
-          </div>
-          <p class="headline">Small tools, served in bites.</p>
-          <p class="quote">“Have a bite, have a utility.”</p>
-          <p class="desc">A growing collection of tiny, useful web tools — open one, use it, get on with your day. No installs, no sign-ups, no nonsense. Fast on any device, because utilities should be.</p>
-          <ul class="chips">
-            <li>unit converter</li><li>live demo below ↓</li><li>no installs</li><li>no sign-ups</li><li>phone-friendly</li><li>new tools regularly</li>
-          </ul>
-          <div class="proj-cta">
-            <a class="btn btn-ink" href="https://the-creative-master.github.io/BiteSizedUtilities/" target="_blank" rel="noopener">Open BiteSizedUtilities <span class="arr ne">↗</span></a>
-            <a class="more" href="https://github.com/the-creative-master/BiteSizedUtilities" target="_blank" rel="noopener">Source on GitHub</a>
-          </div>
-        </div>
-
-        <div class="demo-wrap">
-          <span class="demo-note" aria-hidden="true">try this one
-            <svg viewBox="0 0 44 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 4c14 2 26 10 32 26"/><path d="M27 26l8 5 3-9"/></svg>
-          </span>
-          <div class="phone">
-            <div class="screen" role="group" aria-label="Mini unit converter demo">
-              <div class="sbar" aria-hidden="true">
-                <span id="phoneTime">9:41</span>
-                <span class="icons">
-                  <span class="sig"><i style="height:4px"></i><i style="height:6px"></i><i style="height:8px"></i><i style="height:10px"></i></span>
-                  <span class="batt"><b></b></span>
-                </span>
-              </div>
-              <span class="pill-island" aria-hidden="true"></span>
-              <div class="util">
-                <div class="util-tabs" id="utilTabs" role="tablist" aria-label="Choose a category">
-                  <button type="button" class="util-tab active" data-cat="length">📏 Length</button>
-                  <button type="button" class="util-tab" data-cat="weight">⚖️ Weight</button>
-                  <button type="button" class="util-tab" data-cat="temp">🌡️ Temp</button>
-                </div>
-                <div class="util-inrow">
-                  <input class="util-in" id="utilIn" type="text" inputmode="decimal" value="1" aria-label="Value to convert" autocomplete="off" spellcheck="false">
-                  <select class="util-from" id="utilFrom" aria-label="Convert from unit"></select>
-                </div>
-                <div class="util-out" id="utilOut" aria-live="polite"></div>
-              </div>
-              <div class="home-bar" aria-hidden="true"></div>
-            </div>
           </div>
         </div>
       </article>
@@ -740,6 +761,81 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
       </article>
 
     </div>
+
+    <div class="more-head reveal">
+      <div class="tag">[ 01.5 — the rest of the shelf ]</div>
+      <h3 class="more-title">More stuff <em>worth a click.</em></h3>
+      <p class="more-side">The three above get the spotlight, but everything else is live too — a browser inside a browser, a mobile OS, limitless chat, kid-friendly space trips and more.</p>
+    </div>
+
+    <div class="more-grid">
+      <a class="m-card reveal" style="--d:0ms" href="https://the-creative-master.github.io/Creativium/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🌐</span>
+        <b>Creativium</b>
+        <small>A web browser running inside a web browser — proxies and much more.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:30ms" href="https://the-creative-master.github.io/VeltrionOS/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">📱</span>
+        <b>VeltrionOS</b>
+        <small>A mobile OS in your browser: web proxies, GitHub importers and more.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:60ms" href="https://voxelchat.vercel.app" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">💬</span>
+        <b>VoxelChat</b>
+        <small>Chat without limits — the only limit is how much of a potato your device is.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:90ms" href="https://the-creative-master.github.io/An-IDE-For-Every-Language/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🧑‍💻</span>
+        <b>An IDE For Every Language</b>
+        <small>A community mission: an offline .html IDE for every coding language.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:120ms" href="https://the-creative-master.github.io/FoldrForge/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">📁</span>
+        <b>FoldrForge</b>
+        <small>The go-to tool for making (and downloading) folder structures.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:150ms" href="https://the-creative-master.github.io/RepoScrape/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🕷️</span>
+        <b>RepoScrape</b>
+        <small>Scrape GitHub repos by topic — the possibilities are endless.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:180ms" href="https://the-creative-master.github.io/space-4-kids/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🚀</span>
+        <b>space-4-kids</b>
+        <small>A fun, wholesome way to explore space with your kids — 3D models included.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:210ms" href="https://the-creative-master.github.io/20w14infinite-Hub/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🎮</span>
+        <b>20w14infinite Hub</b>
+        <small>Show off your Minecraft 20w14∞ dimension abominations.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:240ms" href="https://the-creative-master.github.io/UAE-National-Day/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🇦🇪</span>
+        <b>UAE National Day</b>
+        <small>Celebrating the UAE's 55th birthday. 🎉</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:270ms" href="https://the-creative-master.github.io/TCM-s-Minecraft-Stuff/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">⛏️</span>
+        <b>TCM's Minecraft Stuff</b>
+        <small>A home for all the mods I publish on CurseForge.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+      <a class="m-card reveal" style="--d:300ms" href="https://the-creative-master.github.io/SchoolGames/" target="_blank" rel="noopener">
+        <span class="m-ico" aria-hidden="true">🎉</span>
+        <b>SchoolGames</b>
+        <small>Games for school. YAY.</small>
+        <span class="m-go" aria-hidden="true">↗</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -780,8 +876,8 @@ footer{border-top:var(--bw) solid var(--ink);padding-block:26px}
       <span class="a" aria-hidden="true">↗</span>
     </a>
     <div class="small-links reveal">
-      <a class="btn" href="https://the-creative-master.github.io/E-Plus-Plus/" target="_blank" rel="noopener"><span class="app epp" aria-hidden="true">E++</span>E++ <span class="arr ne">↗</span></a>
       <a class="btn" href="https://the-creative-master.github.io/BiteSizedUtilities/" target="_blank" rel="noopener"><span class="app bsu" aria-hidden="true">🧰</span>BiteSizedUtilities <span class="arr ne">↗</span></a>
+      <a class="btn" href="https://the-creative-master.github.io/E-Plus-Plus/" target="_blank" rel="noopener"><span class="app epp" aria-hidden="true">E++</span>E++ <span class="arr ne">↗</span></a>
       <a class="btn" href="https://the-creative-master.github.io/Operating-System-Mayhem-/" target="_blank" rel="noopener"><span class="app osm" aria-hidden="true">&gt;:)</span>Operating System Mayhem <span class="arr ne">↗</span></a>
     </div>
   </div>
